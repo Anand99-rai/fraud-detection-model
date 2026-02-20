@@ -1,19 +1,20 @@
 # 🚨 Fraud Detection System (Machine Learning)
 
 A Machine Learning project that predicts fraudulent financial transactions using classification algorithms.  
-This project demonstrates an end-to-end ML workflow including data preprocessing, model training, evaluation, and prediction.
+This project demonstrates a complete ML workflow including data preprocessing, feature engineering, model training, evaluation, and threshold optimization.
 
 ---
 
 ## 📌 Project Overview
 
-Fraud detection is a critical problem in financial systems.  
-This project builds a supervised learning model that classifies transactions as:
+Fraud detection is a critical challenge in financial systems where early and accurate identification of suspicious transactions can prevent significant losses.
+
+This project builds a supervised classification model that categorizes transactions as:
 
 - ✅ Legitimate  
 - ❌ Fraudulent  
 
-The objective is to reduce false negatives (fraud predicted as legitimate) while maintaining high overall accuracy.
+The primary objective is to minimize false negatives (fraud predicted as legitimate) while maintaining strong precision and overall model performance.
 
 ---
 
@@ -25,21 +26,22 @@ The objective is to reduce false negatives (fraud predicted as legitimate) while
 - Scikit-learn  
 - Matplotlib  
 - Seaborn  
-- Flask (for deployment, if applicable)
+- Jupyter Notebook  
 
 ---
 
 ## 📂 Project Structure
 
 ```
-Fraud-Detection/
+fraud-detection-model/
 │
-├── train.py              # Model training script
-├── predict.py            # Prediction script
-├── requirements.txt      # Project dependencies
-├── .gitignore            # Ignored files
-└── README.md             # Project documentation
+├── fraud_detection.ipynb     # Model development notebook
+├── README.md                 # Project documentation
+├── requirements.txt          # Project dependencies
+└── .gitignore                # Ignored files
 ```
+
+> Note: Dataset files, virtual environment, and trained model files (.pkl) are excluded from version control.
 
 ---
 
@@ -69,29 +71,24 @@ pip install -r requirements.txt
 
 ## 🚀 How to Run
 
-### Train the Model
+### Open the Notebook
 
 ```
-python train.py
+jupyter notebook
 ```
 
-### Make Predictions
+Open:
 
 ```
-python predict.py
+fraud_detection.ipynb
 ```
 
-### Run Flask App (if included)
-
-```
-python app.py
-```
-
-Open in browser:
-
-```
-http://127.0.0.1:5000
-```
+Run all cells to:
+- Load dataset  
+- Perform preprocessing  
+- Train the model  
+- Evaluate performance  
+- Generate predictions  
 
 ---
 
@@ -102,19 +99,21 @@ The model is evaluated using:
 - Accuracy Score  
 - Precision  
 - Recall  
+- F1-Score  
 - Confusion Matrix  
+- ROC-AUC Score  
 
-Performance is optimized to effectively detect fraudulent transactions while minimizing false alarms.
+Special attention is given to Recall to ensure fraudulent transactions are not missed.
 
 ---
 
-## 📈 Key Features
+## 📈 Features Used
 
 - Transaction amount  
 - Account balance before transaction  
 - Account balance after transaction  
 - Transaction type  
-- Engineered fraud indicators  
+- Engineered fraud-related indicators  
 
 ---
 
@@ -122,21 +121,16 @@ Performance is optimized to effectively detect fraudulent transactions while min
 
 - Hyperparameter tuning  
 - Cross-validation  
-- Deployment on cloud platforms  
+- Deployment using Flask or FastAPI  
 - Real-time fraud detection API  
-- Use advanced models like XGBoost or LightGBM  
+- Implementation of advanced models like XGBoost or LightGBM  
 
 ---
 
-## 📜 License
-
-This project is open-source and available under the MIT License.
-
----
 
 ## 👨‍💻 Author
 
 Anand Rai  
 GitHub: https://github.com/Anand99-rai
-﻿# fraud-detection-model
+
 
